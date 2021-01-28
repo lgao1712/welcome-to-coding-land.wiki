@@ -2,7 +2,7 @@ YouTube.com
 https://builtwith.com/youtube.com
 
 # Authors (Git Usernames) 
-### Dhara (dhara-ux)
+### Dharanija Sathya (dhara-ux)
 ### Lucy Gao (lgao1712)
 ### Prabhavathi Janaswami (prabha320)
 ### Tatiana Podvina (tany44)
