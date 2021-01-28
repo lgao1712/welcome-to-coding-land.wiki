@@ -43,6 +43,6 @@ YouTube allows users to upload, view, rate, share, add to playlists, report, com
 This Wiki is designed so that the breakdown of responsibilities are shown through the [content] → [author] syntax.
 We've also uploaded a video about this project on Youtube: ___
 
-# Best Practice task → Tatiana
+# Best Practice task → Everyone
 ### Put yourself in the shoes of a 5-year old and explain the technology in simple terms.
 
