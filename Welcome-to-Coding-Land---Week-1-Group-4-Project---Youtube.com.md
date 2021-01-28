@@ -14,8 +14,8 @@ Google Font APIGoogle Font API → Dhara
 
 ## Frameworks
 PHP → Lucy
-## Mobile    → Dhara
-Viewport MetaViewport Meta     
+## Mobile  → Dhara
+Viewport MetaViewport Meta
 IPhone / Mobile Compatible
 Mobile Non Scaleable Content
 ## Operating Systems and Servers
@@ -23,7 +23,8 @@ QUIC → Dhara
 ## Document Standards
 HTML5 DocTypeHTML5 DocType → Prabha
 Cascading Style Sheets → Prabha
-Content Type OptionsContent Type Options → Prabha
+Content Type OptionsContent
+Type Options → Prabha
 The X-Frame-Options → Dhara
 Strict Transport Security → Dhara
 HSTS → Tatiana
